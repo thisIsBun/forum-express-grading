@@ -1,4 +1,7 @@
 <h1>餐廳後台</h1>
+<nav class='nav my-4'>
+  <a class='nav-link p-0' href='/admin/users'>Users</a>
+</nav>
 <a href='/admin/restaurants/create'>
   <button type='button' class='btn btn-primary'>New Restaurant</button>
 </a>
@@ -19,12 +22,18 @@
         <td>{{this.name}}</td>
         <td>
           <button type='button' class='btn btn-link'>
-            <a class='btn btn-link link-primary' href='/admin/restaurants/{{this.id}}'>
+            <a
+              class='btn btn-link link-primary'
+              href='/admin/restaurants/{{this.id}}'
+            >
               Show
             </a>
           </button>
           <button type='button' class='btn btn-link'>
-            <a class='btn btn-link link-primary' href='/admin/restaurants/{{this.id}}/edit'>
+            <a
+              class='btn btn-link link-primary'
+              href='/admin/restaurants/{{this.id}}/edit'
+            >
               Edit
             </a>
           </button>
@@ -33,7 +42,11 @@
             method='POST'
             style='display: inline;'
           >
-            <button type='submit' class='btn btn-link link-danger' onclick="return confirm(`confirm delete {{this.name}} ?`)">Delete</button>
+            <button
+              type='submit'
+              class='btn btn-link link-danger'
+              onclick='return confirm(`confirm delete {{this.name}} ?`)'
+            >Delete</button>
           </form>
         </td>
       </tr>

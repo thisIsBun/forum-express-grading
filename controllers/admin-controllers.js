@@ -1,4 +1,4 @@
-const { Restaurant } = require('../models')
+const { Restaurant, User } = require('../models')
 const { localFileHandler } = require('../helpers/file-helper')
 
 const adminController = {
@@ -88,6 +88,15 @@ const adminController = {
       .then(() => {
         req.flash('success_msg', 'Delete restaurant success')
         res.redirect('/admin/restaurants')
+      })
+      .catch(error => {
+        return next(error)
+      })
+  },
+  getUsers: (req, res, next) => {
+    return User.findAll({ raw: true })
+      .then(users => {
+        return res.render('admin/users', { users })
       })
       .catch(error => {
         return next(error)
