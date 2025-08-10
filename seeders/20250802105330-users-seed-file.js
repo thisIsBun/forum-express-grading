@@ -9,24 +9,24 @@ module.exports = {
       [
         {
           name: 'root',
-          email: 'root@gmail.com',
-          password: await bcrypt.hash('1111', 10),
+          email: 'root@example.com',
+          password: await bcrypt.hash('12345678', 10),
           created_at: new Date(),
           updated_at: new Date(),
           is_admin: true
         },
         {
           name: 'user1',
-          email: 'user1@gmail.com',
-          password: await bcrypt.hash('1111', 10),
+          email: 'user1@example.com',
+          password: await bcrypt.hash('12345678', 10),
           created_at: new Date(),
           updated_at: new Date(),
           is_admin: false
         },
         {
           name: 'user2',
-          email: 'user2@gmail.com',
-          password: await bcrypt.hash('1111', 10),
+          email: 'user2@example.com',
+          password: await bcrypt.hash('12345678', 10),
           created_at: new Date(),
           updated_at: new Date(),
           is_admin: false
